@@ -1,0 +1,32 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated processed dataset
+dataset/processed_tweets.csv
+
+# Error-analysis examples
+reports/misclassified_tweets.csv
