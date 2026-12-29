@@ -98,3 +98,14 @@ The selected Word TF-IDF SVM was evaluated on a stratified test set of 4,957 twe
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
 | Word TF-IDF SVM | 89.39% |
+
+
+### Application Screenshots
+
+**Homepage**
+
+![Hate Speech Detection Homepage](screenshots/homepage.png)
+
+**Prediction Result**
+
+![Hate Speech Detection Prediction](screenshots/prediction-result.png)
