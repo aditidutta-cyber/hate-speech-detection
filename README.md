@@ -2,6 +2,12 @@
 
 An NLP and Machine Learning project that classifies Twitter text into three categories: **Hate Speech, Offensive Language, and Neither**.
 
+## 🌐 Live Application
+
+**Try the application:** https://aditi-hate-speech-detection.streamlit.app
+
+**GitHub Repository:** https://github.com/aditidutta-cyber/hate-speech-detection
+
 ## 📌 Project Overview
 
 The Hate Speech Detection System uses Natural Language Processing (NLP) and a Linear Support Vector Machine (SVM) classifier to identify potentially harmful language in tweets.
@@ -55,7 +61,7 @@ The project uses the Davidson Hate Speech and Offensive Language dataset.
 8. Hyperparameter tuning.
 9. Model comparison and error analysis.
 10. Saving the selected model.
-11. Building an interactive Streamlit application.
+11. Building and deploying an interactive Streamlit application.
 
 ## 🧠 Final Model
 
@@ -91,123 +97,4 @@ The selected Word TF-IDF SVM was evaluated on a stratified test set of 4,957 twe
 
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
-| Word TF-IDF SVM | 89.39% | 0.7467 |
-| Word + Character TF-IDF SVM | 89.59% | 0.7506 |
-
-The Word TF-IDF SVM was selected because it achieved better Hate Speech precision and Hate Speech F1, aligning with the project's preference for avoiding excessive false-positive Hate Speech predictions.
-
-## 🌐 Streamlit Application
-
-The application allows users to enter a tweet and receive one of three predictions:
-
-- Hate Speech
-- Offensive Language
-- Neither
-
-### Run Locally
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/aditidutta-cyber/hate-speech-detection.git
-cd hate-speech-detection
-```
-
-**2. Create a virtual environment**
-
-```bash
-python -m venv .venv
-```
-
-**3. Activate the environment**
-
-Windows PowerShell:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-**4. Install dependencies**
-
-```bash
-pip install pandas numpy scikit-learn nltk matplotlib seaborn streamlit joblib
-```
-
-**5. Launch the application**
-
-```bash
-python -m streamlit run app.py
-```
-
-Open `http://localhost:8501` in your browser.
-
-## 📁 Project Structure
-
-```text
-Hate_Speech_Detection/
-│
-├── dataset/
-│   ├── labeled_data.csv
-│   └── processed_tweets.csv
-│
-├── models/
-│   └── hate_speech_model.joblib
-│
-├── notebooks/
-│
-├── reports/
-│   ├── class_distribution.png
-│   ├── tweet_length_distribution.png
-│   ├── model_comparison.csv
-│   ├── svm_model_comparison.csv
-│   └── misclassified_tweets.csv
-│
-├── src/
-│   ├── preprocessing.py
-│   ├── preprocess_dataset.py
-│   ├── inspect_dataset.py
-│   ├── eda.py
-│   ├── tfidf_features.py
-│   ├── train_logistic_regression.py
-│   ├── train_naive_bayes.py
-│   ├── train_svm.py
-│   ├── tune_models.py
-│   ├── compare_models.py
-│   ├── compare_svm_models.py
-│   ├── error_analysis.py
-│   └── save_final_model.py
-│
-├── app.py
-└── README.md
-```
-
-## ⚠️ Limitations
-
-- The dataset contains significantly imbalanced classes.
-- Hate Speech detection performance remains limited.
-- Context, sarcasm, spelling variations and ambiguous expressions can affect predictions.
-- The model may confuse offensive language with hate speech.
-- Predictions should not be treated as definitive moderation decisions.
-
-This application is an educational research prototype, not a production-ready moderation system.
-
-## 🚀 Future Improvements
-
-- Improve minority-class classification.
-- Explore contextual NLP models such as BERT.
-- Add confidence and uncertainty analysis.
-- Expand testing on diverse and contemporary text.
-- Deploy the application publicly.
-- Improve interpretability and error analysis.
-
-## 👩‍💻 Author
-
-**Aditi Dutta**
-
-B.Tech Computer Science and Engineering
-
-GitHub: https://github.com/aditidutta-cyber
-
----
-
-*Developed as a Natural Language Processing and Machine Learning project.*
+| Word TF-IDF SVM | 89.39% |
